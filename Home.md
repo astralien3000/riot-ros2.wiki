@@ -5,3 +5,7 @@ RIOT-ROS2 is a modification of the main [ROS2 stack](https://github.com/ros2/ros
 # Installation
 
 Currently, the installation is described in the [README](https://github.com/astralien3000/riot-ros2/blob/master/README.md).
+
+# Design documentation
+
+You can find some documentation on the design of this project [here](Design).
